@@ -1,7 +1,7 @@
 ### Create new tag
-git tag v[MAJOR].[MINOR].[PATCH]
+git tag [MAJOR].[MINOR].[PATCH]
 
-_example v1.0.1_
+_example 1.2.0_
 
 ### Push tag
 git push origin --tags
